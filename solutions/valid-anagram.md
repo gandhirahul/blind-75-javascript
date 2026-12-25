@@ -1,6 +1,6 @@
 # Valid Anagram
 
-[View on LeetCode](https://leetcode.com/problems/valid-anagram/)
+[View on YouTube](https://www.youtube.com/shorts/DcDWnUqc1FU) · [View on LeetCode](https://leetcode.com/problems/valid-anagram/)
 
 O(n) time, O(1) space
 

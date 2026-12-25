@@ -1,6 +1,6 @@
 # Reverse Linked List
 
-[View on LeetCode](https://leetcode.com/problems/reverse-linked-list/)
+[View on YouTube](https://www.youtube.com/shorts/by4Qzoz9W9c) · [View on LeetCode](https://leetcode.com/problems/reverse-linked-list/)
 
 O(n) time, O(1) space
 

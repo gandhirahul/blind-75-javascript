@@ -1,6 +1,6 @@
 # Linked List Cycle
 
-[View on LeetCode](https://leetcode.com/problems/linked-list-cycle/)
+[View on YouTube](https://www.youtube.com/shorts/EPlb1XDurH8) · [View on LeetCode](https://leetcode.com/problems/linked-list-cycle/)
 
 O(n) time, O(1) space
 

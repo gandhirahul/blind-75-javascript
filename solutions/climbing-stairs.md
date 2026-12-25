@@ -1,6 +1,6 @@
 # Climbing Stairs
 
-[View on LeetCode](https://leetcode.com/problems/climbing-stairs/)
+[View on YouTube](https://www.youtube.com/shorts/YeKZ5VRI9L4) · [View on LeetCode](https://leetcode.com/problems/climbing-stairs/)
 
 DP array: O(n) time, O(n) space
 

@@ -2,9 +2,13 @@
 
 My JavaScript solutions to the Blind 75 LeetCode problems, grouped by topic.
 
+Each solved problem is also explained in a YouTube Short: [watch the full playlist](https://www.youtube.com/playlist?list=PLFmTB2l5Z3NI).
+
+A ticked box means the problem is solved. Its name opens the solution, and **YouTube** opens the video.
+
 ## Array
 
-- [x] [Two Sum](solutions/two-sum.md)
+- [x] [Two Sum](solutions/two-sum.md) · [YouTube](https://www.youtube.com/shorts/vcslpK7Qpc0)
 - [ ] [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
 - [ ] [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
 - [ ] [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
@@ -25,7 +29,7 @@ My JavaScript solutions to the Blind 75 LeetCode problems, grouped by topic.
 
 ## Dynamic Programming
 
-- [x] [Climbing Stairs](solutions/climbing-stairs.md)
+- [x] [Climbing Stairs](solutions/climbing-stairs.md) · [YouTube](https://www.youtube.com/shorts/YeKZ5VRI9L4)
 - [ ] [Coin Change](https://leetcode.com/problems/coin-change/)
 - [ ] [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
 - [ ] [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
@@ -58,8 +62,8 @@ My JavaScript solutions to the Blind 75 LeetCode problems, grouped by topic.
 
 ## Linked List
 
-- [x] [Reverse Linked List](solutions/reverse-linked-list.md)
-- [x] [Linked List Cycle](solutions/linked-list-cycle.md)
+- [x] [Reverse Linked List](solutions/reverse-linked-list.md) · [YouTube](https://www.youtube.com/shorts/by4Qzoz9W9c)
+- [x] [Linked List Cycle](solutions/linked-list-cycle.md) · [YouTube](https://www.youtube.com/shorts/EPlb1XDurH8)
 - [ ] [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
 - [ ] [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
 - [ ] [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
@@ -77,7 +81,7 @@ My JavaScript solutions to the Blind 75 LeetCode problems, grouped by topic.
 - [ ] [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
 - [ ] [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
 - [ ] [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
-- [x] [Valid Anagram](solutions/valid-anagram.md)
+- [x] [Valid Anagram](solutions/valid-anagram.md) · [YouTube](https://www.youtube.com/shorts/DcDWnUqc1FU)
 - [ ] [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
 - [ ] [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)
 - [ ] [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)

@@ -1,6 +1,6 @@
 # Two Sum
 
-[View on LeetCode](https://leetcode.com/problems/two-sum/)
+[View on YouTube](https://www.youtube.com/shorts/vcslpK7Qpc0) · [View on LeetCode](https://leetcode.com/problems/two-sum/)
 
 O(n) time, O(n) space
 
