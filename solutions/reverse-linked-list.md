@@ -2,6 +2,8 @@
 
 [View on LeetCode](https://leetcode.com/problems/reverse-linked-list/)
 
+O(n) time, O(1) space
+
 ```js
 var reverseList = function (head) {
   let prev = null;
