@@ -17,7 +17,7 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 - [ ] [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 - [ ] [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
 - [ ] [3Sum](https://leetcode.com/problems/3sum/)
-- [ ] [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+- [x] [Container With Most Water](solutions/container-with-most-water.md)
 
 ## Binary
 
@@ -78,7 +78,7 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 
 ## String
 
-- [ ] [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+- [x] [Longest Substring Without Repeating Characters](solutions/longest-substring-without-repeating-characters.md)
 - [ ] [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
 - [ ] [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
 - [x] [Valid Anagram](solutions/valid-anagram.md) · [YouTube](https://www.youtube.com/shorts/DcDWnUqc1FU)
