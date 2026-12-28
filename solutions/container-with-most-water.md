@@ -1,6 +1,6 @@
 # Container With Most Water
 
-[View on LeetCode](https://leetcode.com/problems/container-with-most-water/)
+[View on YouTube](https://www.youtube.com/shorts/7jYYe1trjhA) · [View on LeetCode](https://leetcode.com/problems/container-with-most-water/)
 
 Two pointers: O(n) time, O(1) space
 

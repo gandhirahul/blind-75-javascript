@@ -17,12 +17,12 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 - [ ] [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 - [ ] [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
 - [ ] [3Sum](https://leetcode.com/problems/3sum/)
-- [x] [Container With Most Water](solutions/container-with-most-water.md)
+- [x] [Container With Most Water](solutions/container-with-most-water.md) · [YouTube](https://www.youtube.com/shorts/7jYYe1trjhA)
 
 ## Binary
 
 - [ ] [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/)
-- [ ] [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)
+- [x] [Number of 1 Bits](solutions/number-of-1-bits.md)
 - [ ] [Counting Bits](https://leetcode.com/problems/counting-bits/)
 - [ ] [Missing Number](https://leetcode.com/problems/missing-number/)
 - [ ] [Reverse Bits](https://leetcode.com/problems/reverse-bits/)
@@ -46,7 +46,7 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 - [ ] [Clone Graph](https://leetcode.com/problems/clone-graph/)
 - [ ] [Course Schedule](https://leetcode.com/problems/course-schedule/)
 - [ ] [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)
-- [ ] [Number of Islands](https://leetcode.com/problems/number-of-islands/)
+- [x] [Number of Islands](solutions/number-of-islands.md)
 - [ ] [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
 - [ ] [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)
 - [ ] [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)
@@ -78,7 +78,7 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 
 ## String
 
-- [x] [Longest Substring Without Repeating Characters](solutions/longest-substring-without-repeating-characters.md)
+- [x] [Longest Substring Without Repeating Characters](solutions/longest-substring-without-repeating-characters.md) · [YouTube](https://www.youtube.com/shorts/whXAj_gch48)
 - [ ] [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
 - [ ] [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
 - [x] [Valid Anagram](solutions/valid-anagram.md) · [YouTube](https://www.youtube.com/shorts/DcDWnUqc1FU)

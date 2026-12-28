@@ -1,6 +1,6 @@
 # Longest Substring Without Repeating Characters
 
-[View on LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+[View on YouTube](https://www.youtube.com/shorts/whXAj_gch48) · [View on LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
 
 Map: O(n) time, O(k) space (k = different characters)
 
