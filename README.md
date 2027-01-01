@@ -6,6 +6,8 @@ Each solved problem is also explained in a YouTube Short: [watch the full playli
 
 A ticked box means the problem is solved. Its name opens the solution, and **YouTube** opens the video.
 
+Not sure which trick a problem needs? Start with [10 clues, 10 templates](patterns.md).
+
 ## Array
 
 - [x] [Two Sum](solutions/two-sum.md) · [YouTube](https://www.youtube.com/shorts/vcslpK7Qpc0)
@@ -55,7 +57,7 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 ## Interval
 
 - [ ] [Insert Interval](https://leetcode.com/problems/insert-interval/)
-- [ ] [Merge Intervals](https://leetcode.com/problems/merge-intervals/)
+- [x] [Merge Intervals](solutions/merge-intervals.md)
 - [ ] [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
 - [ ] [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/)
 - [ ] [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/)
@@ -73,7 +75,7 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 
 - [ ] [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)
 - [ ] [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)
-- [ ] [Rotate Image](https://leetcode.com/problems/rotate-image/)
+- [x] [Rotate Image](solutions/rotate-image.md)
 - [ ] [Word Search](https://leetcode.com/problems/word-search/)
 
 ## String
@@ -93,7 +95,7 @@ A ticked box means the problem is solved. Its name opens the solution, and **You
 
 - [ ] [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
 - [ ] [Same Tree](https://leetcode.com/problems/same-tree/)
-- [x] [Invert Binary Tree](solutions/invert-binary-tree.md)
+- [x] [Invert Binary Tree](solutions/invert-binary-tree.md) · [YouTube](https://www.youtube.com/shorts/fIWFbFI5YRg)
 - [ ] [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
 - [ ] [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
 - [ ] [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)

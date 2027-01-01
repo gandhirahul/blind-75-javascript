@@ -1,6 +1,6 @@
 # Invert Binary Tree
 
-[View on LeetCode](https://leetcode.com/problems/invert-binary-tree/)
+[View on YouTube](https://www.youtube.com/shorts/fIWFbFI5YRg) · [View on LeetCode](https://leetcode.com/problems/invert-binary-tree/)
 
 Recursion: O(n) time, O(h) space (h is the height of the tree)
 
